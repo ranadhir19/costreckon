@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "costreckon"
+version = "1.0.0"
+description = "Offline auditor for LLM application spend: five waste classes, measurable savings headlined, speculative savings fenced off."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Ranadhir Ghosh" }]
+keywords = ["llm", "finops", "cost", "audit", "semantic-cache", "routing", "batching"]
+
+[project.scripts]
+costreckon = "costreckon.cli:main"
+
+[tool.setuptools]
+packages = ["costreckon"]
